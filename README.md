@@ -354,13 +354,26 @@ but about finding better ways to solve them.*
 
 </div>
 
-<!--
-Enable this section after running the contribution snake workflow.
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/yaksh0210/yaksh0210/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/yaksh0210/yaksh0210/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/yaksh0210/yaksh0210/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    width="100%"
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/yaksh0210/yaksh0210/output/github-contribution-grid-snake.svg"
+  />
+</picture>
+
 </div>
--->
 
 ---
 
